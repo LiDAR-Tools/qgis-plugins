@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<plugins>
+  <pyqgis_plugin name="LiDAR Tools" version="1.4.0" plugin_id="lidar_tools">
+    <description>LiDAR processing and DJI FlightHub 2 mission planning tools for the Processing Toolbox.</description>
+    <about>Adds five Processing tools under "LiDAR Tools": LiDAR Data Processing (LAS/LAZ via PDAL + GDAL), Ellipsoid Height DEM Generator (ellipsoidal DEM for DJI FlightHub 2), Regen Survey Flightlines and Treetops Survey Flightlines (waypoint mission KMZ for DJI FlightHub 2), and Clip Gaussian Splats (clips DJI Terra 3D Gaussian Splat blocks to an AOI, with optional SOG output). Uses the PDAL and GDAL bundled with QGIS.</about>
+    <version>1.4.0</version>
+    <qgis_minimum_version>3.44</qgis_minimum_version>
+    <qgis_maximum_version>3.99</qgis_maximum_version>
+    <homepage />
+    <file_name>lidar_tools.1.4.0.zip</file_name>
+    <icon />
+    <author_name>LiDAR Tools</author_name>
+    <download_url>https://github.com/LiDAR-Tools/qgis-plugins/releases/download/v1.4.0/lidar_tools.1.4.0.zip</download_url>
+    <uploaded_by>LiDAR Tools</uploaded_by>
+    <create_date>2026-12-03</create_date>
+    <update_date>2026-12-03</update_date>
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+    <tracker />
+    <repository />
+    <tags>lidar,las,laz,pdal,dem,dji,flighthub,drone,waypoint,kmz</tags>
+  </pyqgis_plugin>
+</plugins>
